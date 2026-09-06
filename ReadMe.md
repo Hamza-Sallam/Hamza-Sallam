@@ -14,7 +14,7 @@
 - <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="20" /> Hi, I’m @Hamza-Sallam
 - 👀 I work in AI and software dev 
 - 📫 How to reach me ... 
-- email: hamza.sallam.eng@outlook.com, website: [hamzasallam.online](https://hamzasallam.online)
+- email: hamza.sallam.eng@outlook.com, website: [hamzasallam.com](https://hamzasallm.com)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
